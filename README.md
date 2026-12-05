@@ -92,7 +92,7 @@ Sign-Language-to-Text-Converter/
 ├── label_encoder.pkl
 ├── requirements.txt
 │
-├── dataset/              # Local dataset (not uploaded)
+├── dataset/              
 │
 └── README.md
 ```
@@ -160,13 +160,6 @@ The project can be extended with:
 - Improved recognition under different lighting and background conditions.
 - Support for additional sign languages.
 - Development of a user-friendly web or mobile application.
-
-## ⚠️ Current Limitations
-
-- Recognition depends on the gestures and classes included in the training data.
-- Performance may vary with lighting, camera quality, and hand positioning.
-- Continuous sign language involves movement, facial expressions, and context, which require more advanced recognition than isolated hand gestures.
-- This project is a prototype and is not a complete sign language translation system.
 
 ---
 
